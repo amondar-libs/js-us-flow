@@ -1,6 +1,6 @@
 {
     "name": "@amondar-libs/js-us-flow",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "description": "A utility for working with US States (abbreviations, names, regex patterns). TypeScript/ESM implementation of php-us-flow.",
     "main": "./dist/index.js",
     "module": "./dist/index.js",
