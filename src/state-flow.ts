@@ -164,7 +164,7 @@ export class StateFlow {
     };
   }
 
-  protected static normalizeNameKey(name: string): string | null {
+  public static normalizeNameKey(name: string): string {
     return  name
       // Squish multiple spaces into a single space, and remove any combining spaces.
       // \x{3164} and \x{1160} are special whitespace characters
