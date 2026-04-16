@@ -1,0 +1,41 @@
+{
+    "name": "@amondar-libs/js-us-flow",
+    "version": "1.0.1",
+    "description": "A utility for working with US States (abbreviations, names, regex patterns). TypeScript/ESM implementation of php-us-flow.",
+    "main": "./dist/index.js",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "import": "./dist/index.js",
+            "types": "./dist/index.d.ts"
+        }
+    },
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE"
+    ],
+    "scripts": {
+        "test": "NODE_OPTIONS='--loader ts-node/esm --no-warnings' node tests/flow.test.ts",
+        "build": "tsc",
+        "prepublishOnly": "npm run build"
+    },
+    "keywords": [
+        "us-states",
+        "state-flow",
+        "geography",
+        "usa"
+    ],
+    "author": "Oleg Sereda (Amondar)",
+    "license": "MIT",
+    "type": "module",
+    "devDependencies": {
+        "@types/node": "^25.6.0",
+        "ts-node": "^10.9.2",
+        "typescript": "^6.0.2"
+    },
+    "dependencies": {
+        "reflect-metadata": "^0.2.2"
+    }
+}
