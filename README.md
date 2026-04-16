@@ -189,6 +189,18 @@ const random = StateFlow.getRandom();
 // }
 ```
 
+### `normalizeNameKey(name: string): string`
+Normalizes a name for use as a lookup key.
+Behavior:
+- Trims whitespace
+- Squishes multiple spaces into a single space (handles special whitespace like `\u3164` and `\u1160`)
+- Converts to lowercase
+- Replaces spaces and hyphens with underscores
+```typescript
+StateFlow.normalizeNameKey('  New   York  '); // "new_york"
+StateFlow.normalizeNameKey('West-Virginia');  // "west_virginia"
+```
+
 ## Using a Custom Vocabulary
 You can use any object or enum as a vocabulary.
 ```typescript
