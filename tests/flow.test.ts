@@ -9,7 +9,7 @@ assert.ok(Array.isArray(shortnames));
 assert.ok(shortnames.includes('AL'));
 assert.ok(shortnames.includes('NY'));
 assert.ok(shortnames.includes('WY'));
-assert.strictEqual(shortnames.length, 48);
+assert.strictEqual(shortnames.length, 51);
 console.log('✓ getAbbreviations');
 
 // getAbbreviationsRegex
@@ -23,7 +23,7 @@ const names = StateFlow.getNames();
 assert.ok(Array.isArray(names));
 assert.ok(names.includes('Alabama'));
 assert.ok(names.includes('New York'));
-assert.strictEqual(names.length, 48);
+assert.strictEqual(names.length, 51);
 console.log('✓ getNames');
 
 // getNamesRegex

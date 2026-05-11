@@ -1,4 +1,5 @@
 export enum State {
+  AK = 'Alaska',
   AL = 'Alabama',
   AZ = 'Arizona',
   AR = 'Arkansas',
@@ -6,8 +7,10 @@ export enum State {
   CO = 'Colorado',
   CT = 'Connecticut',
   DE = 'Delaware',
+  DC = 'District of Columbia',
   FL = 'Florida',
   GA = 'Georgia',
+  HI = 'Hawaii',
   ID = 'Idaho',
   IL = 'Illinois',
   IN = 'Indiana',
