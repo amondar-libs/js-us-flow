@@ -36,7 +36,7 @@ This package is developed with one principle in mind:
 - keys are lowercase for searching, and values are normalized for display.
 
 ### Default Vocabulary
-By default, all methods use the internal `State` enum, which contains 48 U.S. states.
+By default, all methods use the internal `State` enum, which contains 51 U.S. states.
 
 ### Custom Vocabulary
 Most methods accept a final argument (`vocabulary`) which can be any object or enum.
@@ -53,7 +53,7 @@ const codes = StateFlow.getAbbreviations();
 ### `getCount(vocabulary = State): number`
 Returns total number of items in the vocabulary.
 ```typescript
-const count = StateFlow.getCount(); // 48
+const count = StateFlow.getCount(); // 51, including Hawaii, Alaska and District of Columbia
 ```
 
 ### `getNames(vocabulary = State): string[]`
